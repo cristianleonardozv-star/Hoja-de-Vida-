@@ -1,0 +1,74 @@
+.container{
+    max-width: 1200px; 
+    margin: 0 auto;    
+    padding: 20px;
+}
+body {
+  margin: 0;
+}
+header{
+    background-color: #143f72;
+    align-items: center ;
+    display:flex ;
+    color: white; 
+    justify-content: space-between;
+    padding: 20px;
+}
+h1{
+    margin: 0;
+    font-size: 28px;
+    font-family: "Georgia", serif;
+}
+.fotoperfil{
+    width: 130px;
+    height: 130px;
+    border: 3px solid white;
+    border-radius: 50%;
+    object-fit: cover; 
+    margin-left: 20px;
+}
+aside{
+    width: 260px;
+    background-color: #2d5c8a;
+    color: white;
+    padding: 15px;
+    border-right: 3px solid #143f72
+}
+main{
+    flex: 1;
+    padding: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    line-height: 1.6;
+}
+.layout {
+  display: flex;      
+}
+.acerca{
+    text-align: justify 
+}
+.contacto , .habilidades, .educacion{
+    margin: 5px;
+}
+h3{
+    margin: 5px 0 0 0;
+    font-weight: normal;
+}
+aside h3 {
+    border-bottom: 2px solid white;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+.contacto a {
+    text-decoration: none;
+    display: inline-block; /*Hace que el enlace se comporte como un bloque*/
+    padding: 5px 10px;
+    margin: 3px 0;
+    background: white;
+    color: #143f72;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.contacto a:hover {
+    background: #ff9800;
+    color: white;
+}
